@@ -7,6 +7,8 @@ This is my website [j2gl-bytes](https://j2gl.github.io/) Git repository.  You ca
 To start the server:
 ```sh
 hugo server
+# or for draft 
+hugo server -D
 ```
 
 Then go to http://localhost:1313/
